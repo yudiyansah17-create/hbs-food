@@ -67,7 +67,7 @@ ul.cek li::after{content:"";position:absolute;left:8px;top:7px;width:5px;height:
 .jenis a:hover h3{text-decoration:underline;text-underline-offset:4px}
 .samping{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
 .foto{border-radius:8px;overflow:hidden}.foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;aspect-ratio:1/1.02}
-.bukti{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.bukti{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
 .bukti b{font:600 26px/1.2 Figtree,sans-serif;display:block;margin-bottom:8px}
 .bukti p,.tiga p,.alur p{color:var(--lembut)}.bukti p{font-size:16px}.bukti>div,.tiga>div{border-top:2px solid var(--ink);padding-top:18px}
 .tutup{text-align:center}.tutup p{margin:16px auto 0}.tutup .aksi{justify-content:center}
@@ -136,7 +136,7 @@ footer .hak{grid-column:1/-1;border-top:1px solid #ffffff33;padding-top:20px;fon
  header .tombol{display:none}
  nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:8px 5vw 22px;box-shadow:0 14px 24px #241a1622}
  #buka:checked~nav{display:flex}nav a{padding:14px 16px;font-size:18px}
- .jenis,.kemas,.bukti{grid-template-columns:1fr 1fr}
+ .jenis,.kemas{grid-template-columns:1fr 1fr}
  .harga-grid{grid-template-columns:minmax(0,1fr)}
  .kat .samping{grid-template-columns:1fr}.kat .foto img{aspect-ratio:1.7}
  .alur{grid-template-columns:1fr;gap:0}.alur li{display:grid;grid-template-columns:44px 1fr;column-gap:22px;padding:0 0 30px;background:linear-gradient(var(--ink),var(--ink)) 21px 0/1px 100% no-repeat}.alur li::before{grid-row:1/3;margin:0}
@@ -153,5 +153,6 @@ footer .hak{grid-column:1/-1;border-top:1px solid #ffffff33;padding-top:20px;fon
  .tombol{flex:1 1 auto}
  .wa{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:15;box-shadow:0 4px 16px #241a1640}
 }
+@media(max-width:600px){.bukti{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.dobel{grid-template-columns:1fr}footer .isi{grid-template-columns:1fr}.bukti{gap:24px 18px}.bukti b{font-size:29px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
